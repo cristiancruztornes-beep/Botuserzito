@@ -2,3 +2,4 @@ telethon
 google-genai
 aiohttp
 openai
+psycopg[binary]
