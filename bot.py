@@ -13,6 +13,7 @@ from telethon.tl.types import DocumentAttributeSticker, InputMessagesFilterVideo
 from telethon.errors import FloodWaitError
 from google import genai
 from aiohttp import web, ClientSession, ClientTimeout
+from memoria_db import guardar_nota, leer_notas
 
 # ==========================================
 # DATOS (se piden al ejecutar la celda)
